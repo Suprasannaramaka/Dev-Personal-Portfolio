@@ -3,11 +3,11 @@ import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
 const projects = [
      {
-    title: "Dev-Pair",
-   description: "A web-based 1-on-1 mentorship platform",
+    title: "Quick-Chat",
+   description: "",
     image: "/student-mentor.jpg",
     tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" , "MongoDB"],
-    github: "https://github.com/Suprasannaramaka/Dev-Pair",
+    github: "https://github.com/Suprasannaramaka/CHAT-APP",
     },
      {
     title: "AI_Fitness_Tracker",
