@@ -4,7 +4,7 @@ import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 const projects = [
      {
     title: "Quick-Chat",
-   description: "",
+   description: "A messenger app where every user can share messages , images with their contacts & amny maore.",
     image: "/student-mentor.jpg",
     tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" , "MongoDB" , "Express.JS"],
     github: "https://github.com/Suprasannaramaka/CHAT-APP",
