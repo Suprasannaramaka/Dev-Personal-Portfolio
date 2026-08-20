@@ -6,7 +6,7 @@ const projects = [
     title: "Quick-Chat",
    description: "",
     image: "/student-mentor.jpg",
-    tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" , "MongoDB"],
+    tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" , "MongoDB" , "Express.JS"],
     github: "https://github.com/Suprasannaramaka/CHAT-APP",
     },
      {
