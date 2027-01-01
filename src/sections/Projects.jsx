@@ -7,7 +7,7 @@ const projects = [
     description: "This is a stock-flow-inventory-projects where one can see , the item they are looking for is in stock or not and if it is in and what is the quantity that is avalible and what category does it belong to. It makes easy for one who is looking for a specific item when they are categorized.",
     image: "/stockflow-image.jpg",
     tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" , "Python" , "POSTGRESQL"],
-    Presentation:"https://vercel.com/ramakasuprasannas-projects/stockflow-inventory-project",
+    Presentation: "https://vercel.com/ramakasuprasannas-projects/stockflow-inventory-project",
     github: "https://github.com/Suprasannaramaka/stockflow-inventory-project",
     },
      {
@@ -15,7 +15,7 @@ const projects = [
     description: "AI-Fitness App project helps users set fitness goals, track calories, log workouts, and even analyze food images using Google Gemini AI to calculate calorie intake automatically",
     image: "/Fitness.jpg",
     tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" ,"Next.js" ,"MongoDB" , "Exprees"],
-    Presentation:"https://vercel.com/ramakasuprasannas-projects/fitness-tracker",
+    Presentation: "https://vercel.com/ramakasuprasannas-projects/fitness-tracker",
     github: "https://github.com/Suprasannaramaka/Fitness_Tracker",
     },
     
@@ -24,7 +24,7 @@ const projects = [
    description: "A messenger app where every user can share messages , images with their contacts & amny maore.",
     image: "/student-mentor.jpg",
     tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" , "MongoDB" , "Express.JS"],
-     Presentation:"https://vercel.com/ramakasuprasannas-projects/chat-app",
+     Presentation: "https://vercel.com/ramakasuprasannas-projects/chat-app",
      github: "https://github.com/Suprasannaramaka/CHAT-APP",
     },
      {
