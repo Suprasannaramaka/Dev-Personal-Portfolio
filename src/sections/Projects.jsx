@@ -1,4 +1,4 @@
-import { ArrowUpRight , Github } from "lucide-react";
+import { Github , Vercel  } from "lucide-react";
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
 const projects = [
@@ -7,16 +7,16 @@ const projects = [
     description: "This is a stock-flow-inventory-projects where one can see , the item they are looking for is in stock or not and if it is in and what is the quantity that is avalible and what category does it belong to. It makes easy for one who is looking for a specific item when they are categorized.",
     image: "/stockflow-image.jpg",
     tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" , "Python" , "POSTGRESQL"],
+    Vercel:"https://vercel.com/ramakasuprasannas-projects/stockflow-inventory-project",
     github: "https://github.com/Suprasannaramaka/stockflow-inventory-project",
-    vercel:"https://vercel.com/ramakasuprasannas-projects/stockflow-inventory-project",
     },
      {
     title: "AI_Fitness_Tracker",
     description: "AI-Fitness App project helps users set fitness goals, track calories, log workouts, and even analyze food images using Google Gemini AI to calculate calorie intake automatically",
     image: "/Fitness.jpg",
     tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" ,"Next.js" ,"MongoDB" , "Exprees"],
+    Vercel:"https://vercel.com/ramakasuprasannas-projects/fitness-tracker",
     github: "https://github.com/Suprasannaramaka/Fitness_Tracker",
-    vercel:"https://vercel.com/ramakasuprasannas-projects/fitness-tracker"
     },
     
      {
@@ -24,15 +24,15 @@ const projects = [
    description: "A messenger app where every user can share messages , images with their contacts & amny maore.",
     image: "/student-mentor.jpg",
     tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" , "MongoDB" , "Express.JS"],
-    github: "https://github.com/Suprasannaramaka/CHAT-APP",
-    vercel:"https://vercel.com/ramakasuprasannas-projects/chat-app"
+     Vercel:"https://vercel.com/ramakasuprasannas-projects/chat-app",
+     github: "https://github.com/Suprasannaramaka/CHAT-APP",
     },
      {
     title: "Projects Dashboard",
     description: "A personal portfolio website which contains all the projects that has been by myself,thatincludes both personal as well as proffesional work of Mine. ",
     image: "/projectdashboard.jpg",
     tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript"],
-    github: "https://github.com/Suprasannaramaka/Dashboard-Projects",
+    github: "https://github.com/Suprasannaramaka/Dashboard-Projects"
     },
 
 
