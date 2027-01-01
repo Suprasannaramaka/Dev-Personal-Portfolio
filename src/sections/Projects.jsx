@@ -2,12 +2,13 @@ import { ArrowUpRight , Github } from "lucide-react";
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
 const projects = [
-     {
-    title: "Quick-Chat",
-   description: "A messenger app where every user can share messages , images with their contacts & amny maore.",
-    image: "/student-mentor.jpg",
-    tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" , "MongoDB" , "Express.JS"],
-    github: "https://github.com/Suprasannaramaka/CHAT-APP",
+  {
+    title: "Stockflow-inventory-project",
+    description: "This is a stock-flow-inventory-projects where one can see , the item they are looking for is in stock or not and if it is in and what is the quantity that is avalible and what category does it belong to. It makes easy for one who is looking for a specific item when they are categorized.",
+    image: "/stockflow-image.jpg",
+    tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" , "Python" , "POSTGRESQL"],
+    github: "https://github.com/Suprasannaramaka/stockflow-inventory-project",
+    vercel:"https://vercel.com/ramakasuprasannas-projects/stockflow-inventory-project",
     },
      {
     title: "AI_Fitness_Tracker",
@@ -15,6 +16,24 @@ const projects = [
     image: "/Fitness.jpg",
     tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" ,"Next.js" ,"MongoDB" , "Exprees"],
     github: "https://github.com/Suprasannaramaka/Fitness_Tracker",
+    vercel:"https://vercel.com/ramakasuprasannas-projects/fitness-tracker"
+    },
+    
+     {
+    title: "Quick-Chat",
+   description: "A messenger app where every user can share messages , images with their contacts & amny maore.",
+    image: "/student-mentor.jpg",
+    tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" , "MongoDB" , "Express.JS"],
+    github: "https://github.com/Suprasannaramaka/CHAT-APP",
+    vercel:"https://vercel.com/ramakasuprasannas-projects/chat-app"
+    },
+     {
+    title: "AI_Fitness_Tracker",
+    description: "AI-Fitness App project helps users set fitness goals, track calories, log workouts, and even analyze food images using Google Gemini AI to calculate calorie intake automatically",
+    image: "/Fitness.jpg",
+    tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" ,"Next.js" ,"MongoDB" , "Exprees"],
+    github: "https://github.com/Suprasannaramaka/Fitness_Tracker",
+    vercel:"https://vercel.com/ramakasuprasannas-projects/fitness-tracker"
     },
      {
     title: "Projects Dashboard",
@@ -23,6 +42,7 @@ const projects = [
     tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript"],
     github: "https://github.com/Suprasannaramaka/Dashboard-Projects",
     },
+
 
 ];
 export const Projects = () =>
