@@ -28,14 +28,6 @@ const projects = [
     vercel:"https://vercel.com/ramakasuprasannas-projects/chat-app"
     },
      {
-    title: "AI_Fitness_Tracker",
-    description: "AI-Fitness App project helps users set fitness goals, track calories, log workouts, and even analyze food images using Google Gemini AI to calculate calorie intake automatically",
-    image: "/Fitness.jpg",
-    tags: ["React", "Tailwindcss","TypeScript","NodeJs","HTML","CSS","Javscript" ,"Next.js" ,"MongoDB" , "Exprees"],
-    github: "https://github.com/Suprasannaramaka/Fitness_Tracker",
-    vercel:"https://vercel.com/ramakasuprasannas-projects/fitness-tracker"
-    },
-     {
     title: "Projects Dashboard",
     description: "A personal portfolio website which contains all the projects that has been by myself,thatincludes both personal as well as proffesional work of Mine. ",
     image: "/projectdashboard.jpg",
